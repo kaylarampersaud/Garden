@@ -1,0 +1,26 @@
+#level-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+#level-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+
+.peas2 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+#level-3 {
+  display: grid;
+  grid-template-columns: repeat(3 1fr);
+  grid-template-rows: repeat(3 1fr);
+}
+
+.peas3 {
+}
